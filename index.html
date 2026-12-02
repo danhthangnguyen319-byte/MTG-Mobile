@@ -76,8 +76,8 @@ canvas#c{
   padding:calc(var(--hud-t) + 2.5%) calc(var(--hud-r) + 2%) calc(var(--hud-b) + 2%) calc(var(--hud-l) + 2%);
 }
 #ui > *,.p,.p *{pointer-events:auto}
-h1{
-  margin:0;
+.p{max-height:92%;overflow-y:auto;touch-action:auto;-webkit-overflow-scrolling:touch}
+h1{  margin:0;
   text-align:center;
   font:900 calc(var(--u)*7.8)/1.05 Impact,"Arial Black",system-ui;
   color:#e8e8f0;
