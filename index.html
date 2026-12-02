@@ -76,10 +76,11 @@ canvas#c{
   padding:calc(var(--hud-t) + 2.5%) calc(var(--hud-r) + 2%) calc(var(--hud-b) + 2%) calc(var(--hud-l) + 2%);
 }
 #ui > *,.p,.p *{pointer-events:auto}
-.p{max-height:95%;overflow-y:auto;touch-action:pan-x pan-y;padding:8px 14px!important}
-.p h2,.p h3{margin:2px 0!important;font-size:15px!important}
-.p button{padding:5px 10px!important;font-size:12px!important;margin:2px 0!important}
-.p div,.p li,.p tr{padding-top:2px!important;padding-bottom:2px!important;margin-top:2px!important;margin-bottom:2px!important;font-size:12px!important}
+.p{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4px 12px!important;align-items:center!important;max-height:94vh!important;padding:6px 12px!important;font-size:11px!important}
+.p > *:first-child,.p > *:nth-child(2),.p > *:last-child{grid-column:1 / -1!important;text-align:center!important;margin:0!important}
+.p *{font-size:11px!important;padding-top:2px!important;padding-bottom:2px!important;margin-top:1px!important;margin-bottom:1px!important}
+
+
 h1{  margin:0;
   text-align:center;
   font:900 calc(var(--u)*7.8)/1.05 Impact,"Arial Black",system-ui;
